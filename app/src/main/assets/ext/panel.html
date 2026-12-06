@@ -1,0 +1,31 @@
+<div class="win" id="win">
+  <header class="hdr" id="drag">
+    <div class="hbox">
+      <div class="winctl">
+        <span class="langwrap"><button class="ib" id="langBtn" data-act="lang-toggle" title="Language · ভাষা">🌐</button></span>
+        <button class="ib" id="btnMin" title="Minimize" data-icon="min"></button>
+        <button class="ib close" id="btnClose" title="Close (reopen with the round button)" data-icon="x"></button>
+      </div>
+      <div class="brand">
+        <img class="logo" data-logo alt="">
+        <div class="brand-text"><div class="ttl">INFINITY <em>SLOT</em></div><div class="sub" id="subtitle">IVAC appointment assistant</div><div class="licrow"><span class="chip" id="licChip">License</span></div></div>
+      </div>
+      <div class="hrow">
+        <div class="clockbox"><div class="clk" id="clk" title="Local time">00:00:00</div><div class="dt" id="dt"></div></div>
+        <div class="hdr-right">
+          <select id="profileQuick" class="quick" title="Active profile"></select>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="strip" id="strip"></div>
+  <div class="body" id="body">
+    <nav id="nav"></nav>
+    <main id="view"></main>
+  </div>
+  <div class="toasts" id="toasts"></div>
+  <div class="sbar" id="sbar" hidden></div>
+  <div class="modal-root" id="modalRoot"></div>
+</div>
+<div class="vtimer hidden" id="vtimer" title="Time since OTP verify"><button class="vclose" data-act="vt-close" title="Close timer">×</button><span class="vlab">SINCE VERIFY</span><b id="vtime">00:00</b></div>
+<button class="fab" id="fab" title="Open Infinity Slot"><img data-logo alt="" style="width:30px;height:30px"></button>
